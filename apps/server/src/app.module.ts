@@ -4,6 +4,11 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { AuthModule } from './auth/auth.module';
 import { PrismaModule } from './prisma/prisma.module';
+import { ExecuteToolsService } from './tools/execute.tools';
+import { ToolsModule } from './tools/tools.module';
+import { CheckpointerModule } from './checkpointer/checkpointer.module';
+import { ServicesModule } from './services/services.module';
+import { SkillsModule } from './skills/skills.module';
 
 @Module({
   imports: [
@@ -30,8 +35,12 @@ import { PrismaModule } from './prisma/prisma.module';
     }),
     AuthModule,
     PrismaModule,
+    ToolsModule,
+    CheckpointerModule,
+    ServicesModule,
+    SkillsModule,
   ],
   controllers: [AppController],
-  providers: [AppService],
+  providers: [AppService, ExecuteToolsService],
 })
 export class AppModule {}
