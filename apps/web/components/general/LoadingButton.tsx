@@ -1,10 +1,9 @@
-import type { ButtonProps } from '@repo/ui/components/button';
 import { Button } from '@repo/ui/components/button';
 import { cn } from '@repo/ui/lib/utils';
 import { Loader2 } from 'lucide-react';
 import React from 'react';
 
-interface LoadingButtonProps extends ButtonProps {
+interface LoadingButtonProps extends React.ComponentProps<typeof Button> {
   isLoading?: boolean;
   showChildren?: boolean;
 }

@@ -9,6 +9,10 @@ import { ToolsModule } from './tools/tools.module';
 import { CheckpointerModule } from './checkpointer/checkpointer.module';
 import { ServicesModule } from './services/services.module';
 import { SkillsModule } from './skills/skills.module';
+import { PromptsModule } from './prompts/prompts.module';
+import { DeepAgentModule } from './deep-agent/deep-agent.module';
+import { SubAgentsService } from './sub-agents/sub-agents.service';
+import { SubAgentsModule } from './sub-agents/sub-agents.module';
 
 @Module({
   imports: [
@@ -39,8 +43,11 @@ import { SkillsModule } from './skills/skills.module';
     CheckpointerModule,
     ServicesModule,
     SkillsModule,
+    PromptsModule,
+    DeepAgentModule,
+    SubAgentsModule,
   ],
   controllers: [AppController],
-  providers: [AppService, ExecuteToolsService],
+  providers: [AppService, ExecuteToolsService, SubAgentsService],
 })
 export class AppModule {}

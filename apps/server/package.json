@@ -24,6 +24,10 @@
     "find-deadcode": "ts-prune"
   },
   "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.46",
+    "@ai-sdk/openai": "^2.0.76",
+    "@ai-sdk/provider": "^3.0.8",
+    "@casl/ability": "^6.8.0",
     "@nestjs-modules/mailer": "^2.0.2",
     "@nestjs/common": "^11.0.1",
     "@nestjs/core": "^11.0.1",
@@ -35,14 +39,17 @@
     "@prisma/client": "^7.2.0",
     "@repo/db": "workspace:*",
     "@repo/shared-types": "workspace:*",
+    "ai": "^6.0.94",
     "bcrypt": "^6.0.0",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.1",
     "dotenv": "^16.5.0",
     "express": "^5.1.0",
+    "fast-glob": "^3.3.3",
     "googleapis": "^150.0.1",
     "jsonrepair": "^3.12.0",
     "mammoth": "^1.9.0",
+    "micromatch": "^4.0.8",
     "multer": "^2.0.1",
     "nestjs-pino": "^4.4.0",
     "passport-jwt": "^4.0.1",
@@ -54,7 +61,8 @@
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1",
     "ts-prune": "^0.10.3",
-    "xlsx": "^0.18.5"
+    "xlsx": "^0.18.5",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.2.0",

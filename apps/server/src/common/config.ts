@@ -44,4 +44,11 @@ export const config = {
     username: process.env.LOKI_USERNAME!,
     password: process.env.LOKI_PASSWORD!,
   },
+  agent: {
+    provider: (process.env.AGENT_PROVIDER || 'openai') as 'openai' | 'anthropic',
+    model: process.env.AGENT_MODEL || 'gpt-4o',
+    openaiApiKey: process.env.OPENAI_API_KEY,
+    anthropicApiKey: process.env.ANTHROPIC_API_KEY,
+    maxSteps: Number.parseInt(process.env.AGENT_MAX_STEPS || '100', 10),
+  },
 };
